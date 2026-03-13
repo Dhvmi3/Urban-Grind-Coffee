@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Urban Grind Coffee Roasters</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+  <!-- ── Navbar ── -->
+  <nav class="navbar scrolled">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <svg width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M20 4C14.477 4 10 8.477 10 14C10 19.523 14.477 24 20 24C25.523 24 30 19.523 30 14C30 8.477 25.523 4 20 4Z" fill="#6F4E37"/>
+          <path d="M20 24C14.477 24 10 28.477 10 34C10 35.657 10.448 37.216 11.236 38.556C12.849 37.455 15.279 36 20 36C24.721 36 27.151 37.455 28.764 38.556C29.552 37.216 30 35.657 30 34C30 28.477 25.523 24 20 24Z" fill="#6F4E37"/>
+          <ellipse cx="20" cy="14" rx="3" ry="2" fill="#D2B48C"/>
+        </svg>
+        Urban Grind
+      </a>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="coffee.html">Coffee</a></li>
+        <li><a href="story.html">Our Story</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ── Hero ── -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Small-batch · Ethically sourced · Roasted daily</p>
+      <h1>Fresh Roasted,<br><em>Urban Crafted</em></h1>
+      <p>Exceptional coffee roasted in the heart of the city,<br>delivered to your door while it's still at its peak.</p>
+      <span class="hero-cta">
+        <a href="coffee.html" class="btn">Explore Our Beans</a>
+      </span>
+    </div>
+  </section>
+
+  <!-- ── Featured Products ── -->
+  <section class="featured">
+    <div class="container">
+      <div class="featured-header reveal">
+        <span class="section-label">Shop</span>
+        <h2 class="section-title">Bestsellers</h2>
+        <p class="section-sub">Roasted to order. Shipped within 24 hours.</p>
+      </div>
+      <div class="product-grid">
+
+        <div class="product-card reveal reveal-delay-1">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1559056199-641a0acf74cd?auto=format&fit=crop&w=600&q=80" alt="Espresso Blend">
+          </div>
+          <div class="card-body">
+            <span class="card-roast-badge">Dark Roast</span>
+            <h3>Espresso Blend</h3>
+            <p>Rich chocolate and caramel notes with a velvet finish.</p>
+          </div>
+          <div class="card-footer">
+            <span class="price">$18.99</span>
+            <button class="btn-small" onclick="showToast('✓ <strong>Espresso Blend</strong> added to cart')">Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="product-card reveal reveal-delay-2">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1587734195503-904fca47e0e9?auto=format&fit=crop&w=600&q=80" alt="House Blend">
+          </div>
+          <div class="card-body">
+            <span class="card-roast-badge">Medium Roast</span>
+            <h3>House Blend</h3>
+            <p>Smooth, balanced, and approachable. A daily crowd favourite.</p>
+          </div>
+          <div class="card-footer">
+            <span class="price">$16.99</span>
+            <button class="btn-small" onclick="showToast('✓ <strong>House Blend</strong> added to cart')">Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="product-card reveal reveal-delay-3">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1611854779393-1b2da9d400fe?auto=format&fit=crop&w=600&q=80" alt="Single Origin Ethiopia">
+          </div>
+          <div class="card-body">
+            <span class="card-roast-badge">Light Roast</span>
+            <h3>Single Origin Ethiopia</h3>
+            <p>Vibrant blueberry and floral notes from Yirgacheffe.</p>
+          </div>
+          <div class="card-footer">
+            <span class="price">$21.99</span>
+            <button class="btn-small" onclick="showToast('✓ <strong>Single Origin Ethiopia</strong> added to cart')">Add to Cart</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Testimonials ── -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="testimonials-header reveal">
+        <span class="section-label">Reviews</span>
+        <h2 class="section-title">What Our Customers Say</h2>
+      </div>
+      <div class="testimonial-slider">
+        <div class="testimonial active">
+          <blockquote>"The best coffee in town. Their Espresso Blend is the perfect start to any morning."</blockquote>
+          <cite>— Sarah J.</cite>
+        </div>
+        <div class="testimonial">
+          <blockquote>"I subscribed to their monthly delivery and haven't looked back. Always fresh, always exceptional."</blockquote>
+          <cite>— Mike T.</cite>
+        </div>
+        <div class="testimonial">
+          <blockquote>"The staff is knowledgeable and the atmosphere is cozy. A true neighbourhood gem."</blockquote>
+          <cite>— Elena R.</cite>
+        </div>
+      </div>
+      <div class="slider-dots">
+        <span class="dot active" data-index="0"></span>
+        <span class="dot" data-index="1"></span>
+        <span class="dot" data-index="2"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Newsletter ── -->
+  <section class="newsletter">
+    <div class="container reveal">
+      <span class="section-label">Stay Connected</span>
+      <h2>Join the Grind</h2>
+      <p>Brewing tips, origin stories, and exclusive offers — once a month.</p>
+      <form id="newsletter-form">
+        <input type="email" placeholder="Your email address" required>
+        <button type="submit" class="btn btn-fill">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ── Footer ── -->
+  <footer>
+    <div class="container footer-content">
+      <div class="footer-section">
+        <div class="footer-logo">
+          <svg width="28" height="28" viewBox="0 0 40 40" fill="none">
+            <path d="M20 4C14.477 4 10 8.477 10 14C10 19.523 14.477 24 20 24C25.523 24 30 19.523 30 14C30 8.477 25.523 4 20 4Z" fill="#6F4E37"/>
+            <path d="M20 24C14.477 24 10 28.477 10 34C10 35.657 10.448 37.216 11.236 38.556C12.849 37.455 15.279 36 20 36C24.721 36 27.151 37.455 28.764 38.556C29.552 37.216 30 35.657 30 34C30 28.477 25.523 24 20 24Z" fill="#6F4E37"/>
+            <ellipse cx="20" cy="14" rx="3" ry="2" fill="#D2B48C"/>
+          </svg>
+          Urban Grind
+        </div>
+        <p>Small-batch coffee roasted daily<br>in the heart of the city.</p>
+      </div>
+      <div class="footer-section">
+        <h3>Find Us</h3>
+        <p>123 Main Street<br>Anytown, USA</p>
+        <p><a href="mailto:hello@urbangrind.com">hello@urbangrind.com</a></p>
+        <p><a href="tel:5551234567">(555) 123-4567</a></p>
+      </div>
+      <div class="footer-section">
+        <h3>Hours</h3>
+        <p>Mon–Fri: 7am – 6pm<br>Sat–Sun: 8am – 5pm</p>
+        <div class="social-icons" style="margin-top:20px">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Urban Grind Coffee Roasters. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
